@@ -29,8 +29,8 @@
 - **Tags every entry with a date and a one-line summary**, making your past thoughts searchable and scannable.
   **每条都标注日期 + 一句话摘要**，让过去的想法可检索、可浏览。
 
-- **Never overwrites** — appends safely, preserving your growing archive.
-  **绝不覆盖**——安全追加，守护你不断增长的灵感库。
+- **Never overwrites** — inserts at the top, newest first, preserving your growing archive.
+  **绝不覆盖**——插入到文件顶部，最新在前，守护你不断增长的灵感库。
 
 ## How to Use / 使用方法
 
